@@ -1,0 +1,11 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "username": "user",
+      "password": "pass"
+    }
+  ],
+  "events": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
